@@ -1,0 +1,20 @@
+{
+  "name": "suu",
+  "short_name": "suu",
+  "description": "A quiet local-first sleep companion.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0f0e",
+  "theme_color": "#0d1110",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

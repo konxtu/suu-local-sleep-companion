@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Docs and local validation harnesses are kept outside the public repo.
+docs/
+tests/
+test/
+coverage/
+tools/*_qa.mjs
+tools/*_smoke.mjs
+tools/tts_benchmark.mjs
+tools/tts_watchdog.mjs
+tools/tts_outage_recovery_qa.mjs
+tools/__pycache__/
+__pycache__/
+*.pyc
+
+# Local caches and generated audio
+.cache/
+.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Local model/runtime checkouts
+third_party/
+
+# User/private voice material
+local/reference-voices/*.wav
+local/reference-voices/*.pt
+local/reference-voices/*.safetensors
+local/reference-voices/*.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
